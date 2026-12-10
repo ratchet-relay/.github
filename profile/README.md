@@ -55,6 +55,7 @@ support so a listener is a single annotation.
 <a href="https://github.com/ratchet-relay/ratchet-sdk-java"><img alt="ratchet-sdk-java on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--sdk--java-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
 <a href="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+<a href="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/server-compatibility.yml"><img alt="Ratchet server compatibility" src="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/server-compatibility.yml/badge.svg"></a>
 
 #### PHP
 
@@ -65,6 +66,7 @@ connection open between requests. Transactions and subscriptions are not built y
 <a href="https://github.com/ratchet-relay/ratchet-php-extension"><img alt="ratchet-php-extension on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--php--extension-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
 <a href="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+<a href="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/server-compatibility.yml"><img alt="Ratchet server compatibility" src="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/server-compatibility.yml/badge.svg"></a>
 
 #### Go and Python
 
