@@ -59,7 +59,13 @@ support so a listener is a single annotation.
 
 <a href="https://github.com/ratchet-relay/ratchet-sdk-java"><img alt="ratchet-sdk-java on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--sdk--java-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
-SDKs for Go, PHP and Python are coming soon.
+The PHP extension is a C extension for PHP 8.3 and later on Linux and macOS, built on the server's
+own client library. It covers publishing and the administration of topics and ACLs, and keeps its
+connection open between requests. Transactions and subscriptions are not built yet.
+
+<a href="https://github.com/ratchet-relay/ratchet-php-extension"><img alt="ratchet-php-extension on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--php--extension-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
+
+SDKs for Go and Python are coming soon.
 
 ## License
 
