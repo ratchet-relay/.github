@@ -41,6 +41,8 @@ manages topics, ACLs, groups and nodes, and keeps an audit log of every change.
 
 <a href="https://github.com/ratchet-relay/ratchet-ui"><img alt="ratchet-ui on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--ui-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
+<a href="https://github.com/ratchet-relay/ratchet-ui/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-ui/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+
 ### SDKs
 
 #### Java
@@ -51,6 +53,8 @@ support so a listener is a single annotation.
 
 <a href="https://github.com/ratchet-relay/ratchet-sdk-java"><img alt="ratchet-sdk-java on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--sdk--java-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
+<a href="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-sdk-java/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+
 #### PHP
 
 The PHP extension is a C extension for PHP 8.3 and later on Linux and macOS, built on the server's
@@ -58,6 +62,8 @@ own client library. It covers publishing and the administration of topics and AC
 connection open between requests. Transactions and subscriptions are not built yet.
 
 <a href="https://github.com/ratchet-relay/ratchet-php-extension"><img alt="ratchet-php-extension on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--php--extension-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
+
+<a href="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml/badge.svg?branch=main"></a>
 
 #### Go and Python
 
