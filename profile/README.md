@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ratchet-relay/.github/main/profile/assets/ratchet-relay-full-on-dark.svg">
-    <img alt="Ratchet Relay" src="https://raw.githubusercontent.com/ratchet-relay/.github/main/profile/assets/ratchet-relay-full-on-light.svg" width="160">
-  </picture>
-</p>
-
 <h1 align="center">Ratchet Relay</h1>
 
 <p align="center">
