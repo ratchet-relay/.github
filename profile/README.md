@@ -1,8 +1,4 @@
-<h1 align="center">Ratchet Relay</h1>
 
-<p align="center">
-  An open source message broker built around transactions.
-</p>
 
 > [!WARNING]
 > **Not production ready.** Ratchet Relay is under heavy development. The wire protocol, client API,
