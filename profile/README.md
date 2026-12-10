@@ -31,6 +31,7 @@ The broker is a single C binary with a single config file.
 <a href="https://github.com/ratchet-relay/ratchet-server"><img alt="ratchet-server on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--server-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
 
 <a href="https://github.com/ratchet-relay/ratchet-server/actions/workflows/flake-hunt.yml"><img alt="Nightly tests" src="https://github.com/ratchet-relay/ratchet-server/actions/workflows/flake-hunt.yml/badge.svg?branch=main"></a>
+<a href="https://github.com/ratchet-relay/ratchet-server/actions/workflows/real-clock.yml"><img alt="Real clock tests" src="https://github.com/ratchet-relay/ratchet-server/actions/workflows/real-clock.yml/badge.svg?branch=main"></a>
 
 ### Web console
 
