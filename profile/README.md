@@ -68,7 +68,18 @@ connection open between requests. Transactions and subscriptions are not built y
 <a href="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/ci.yml/badge.svg?branch=main"></a>
 <a href="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/server-compatibility.yml"><img alt="Ratchet server compatibility" src="https://github.com/ratchet-relay/ratchet-php-extension/actions/workflows/server-compatibility.yml/badge.svg"></a>
 
-#### Go and Python
+#### Python
+
+The Python SDK is a typed client for Python 3.10 and later on Linux and macOS, built on the server's
+own client library through `ctypes`, with no other dependencies. Its blocking API is safe to share
+between threads. It covers publishing so far; topics, ACLs, subscriptions and asyncio come next.
+
+<a href="https://github.com/ratchet-relay/ratchet-sdk-python"><img alt="ratchet-sdk-python on GitHub" src="https://img.shields.io/badge/GitHub-ratchet--sdk--python-F5A524?style=for-the-badge&logo=github&logoColor=white&labelColor=1F232B"></a>
+
+<a href="https://github.com/ratchet-relay/ratchet-sdk-python/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/ratchet-relay/ratchet-sdk-python/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+<a href="https://github.com/ratchet-relay/ratchet-sdk-python/actions/workflows/server-compatibility.yml"><img alt="Ratchet server compatibility" src="https://github.com/ratchet-relay/ratchet-sdk-python/actions/workflows/server-compatibility.yml/badge.svg"></a>
+
+#### Go
 
 Coming soon.
 
